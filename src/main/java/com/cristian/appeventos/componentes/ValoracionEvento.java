@@ -73,7 +73,13 @@ public class ValoracionEvento extends VBox {
         Label etiquetaTitulo = new Label();
         etiquetaTitulo.textProperty().bind(titulo);
 
-        etiquetaValor.setMinWidth(25);
+        getStyleClass().add("valoracion-evento");
+        etiquetaTitulo.getStyleClass().add("valoracion-titulo");
+        slider.getStyleClass().add("valoracion-slider");
+        etiquetaValor.getStyleClass().add("valoracion-valor");
+
+        etiquetaValor.setMinWidth(38);
+        etiquetaValor.setPrefHeight(30);
         etiquetaValor.setAlignment(Pos.CENTER);
 
         fila.getChildren().addAll(slider, etiquetaValor);

@@ -52,12 +52,21 @@ public class SelectorModalidad extends VBox {
         setSpacing(8);
         setAlignment(Pos.CENTER_LEFT);
 
-        HBox opciones = new HBox(15);
+        getStyleClass().add("selector-modalidad");
+
+        HBox opciones = new HBox(8);
         opciones.setAlignment(Pos.CENTER_LEFT);
+        opciones.getStyleClass().add("modalidad-opciones");
+
+        etiqueta.getStyleClass().add("modalidad-titulo");
 
         presencial.setToggleGroup(grupo);
         online.setToggleGroup(grupo);
         hibrido.setToggleGroup(grupo);
+
+        presencial.getStyleClass().add("modalidad-opcion");
+        online.getStyleClass().add("modalidad-opcion");
+        hibrido.getStyleClass().add("modalidad-opcion");
 
         opciones.getChildren().addAll(
                 presencial, online, hibrido

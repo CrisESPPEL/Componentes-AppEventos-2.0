@@ -51,6 +51,14 @@ public class CampoTextoValidado extends VBox {
         campo.setMaxWidth(Double.MAX_VALUE);
         mensaje.getStyleClass().add("campo-mensaje-error");
 
+        getStyleClass().add("campo-texto-validado");
+
+        etiqueta.getStyleClass().add("campo-texto-titulo");
+
+        campo.getStyleClass().add("campo-texto-input");
+
+        mensaje.getStyleClass().add("campo-mensaje-error");
+
         getChildren().addAll(etiqueta, campo, mensaje);
 
         // Sincroniza el texto interno con la propiedad pública.
